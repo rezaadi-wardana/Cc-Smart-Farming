@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 96%;
+    --foreground: 140 50% 15%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 140 50% 15%;
+    
+    --primary: 140 50% 15%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 140 40% 90%;
+    --secondary-foreground: 140 50% 15%;
+    
+    --muted: 140 20% 95%;
+    --muted-foreground: 0 0% 45%;
+    
+    --accent: 140 40% 75%;
+    --accent-foreground: 140 50% 15%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --border: 140 30% 80%;
+    --input: 140 30% 80%;
+    --ring: 140 50% 15%;
+    
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-green-900 text-white font-semibold py-3 px-6 rounded-lg hover:bg-green-800 transition-colors;
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-sm;
+  }
+  
+  .sensor-card {
+    @apply bg-white rounded-lg border border-green-900/50 p-4 flex items-center justify-between;
+  }
+}
